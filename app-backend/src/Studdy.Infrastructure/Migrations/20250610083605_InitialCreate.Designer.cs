@@ -12,7 +12,7 @@ using Studdy.Infrastructure.Data;
 namespace Studdy.Infrastructure.Migrations
 {
     [DbContext(typeof(StuddyDbContext))]
-    [Migration("20250610045339_InitialCreate")]
+    [Migration("20250610083605_InitialCreate")]
     partial class InitialCreate
     {
         /// <inheritdoc />

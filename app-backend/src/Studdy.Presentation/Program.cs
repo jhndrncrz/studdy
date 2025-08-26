@@ -54,6 +54,17 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
+// Auto-migrate database in development
+if (app.Environment.IsDevelopment())
+{
+    using (var scope = app.Services.CreateScope())
+    {
+        var context = scope.ServiceProvider.GetRequiredService<Studdy.Infrastructure.Data.StuddyDbContext>();
+        context.Database.EnsureCreated(); // This will create the database if it doesn't exist
+        // Alternatively, use: await context.Database.MigrateAsync(); for migrations
+    }
+}
+
 // Configure the HTTP request pipeline
 if (app.Environment.IsDevelopment())
 {

@@ -3,7 +3,7 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Studdy.Presentation.Controllers;
-using Studdy.Presentation.Models.UserMatches;
+using Studdy.Presentation.Models.Users.UserMatches;
 using Studdy.Application.Features.Users.UserMatches.Commands.CreateUserMatch;
 using Studdy.Application.Features.Users.UserMatches.Queries.GetUserMatches;
 using Studdy.Domain.Features.Users.UserMatches;
